@@ -1,34 +1,51 @@
 ﻿<div align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=rect&height=210&color=0:0f172a,55:164e63,100:0891b2&text=TRINH%20NGUYEN%20BAO%20DUY&fontColor=f8fafc&fontSize=32&fontAlignY=40&desc=%3E_%20FULL%20STACK%20DEVELOPER%20%C2%B7%20AI%20EXPLORER&descAlignY=62&descSize=15&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:020617,50:0f172a,100:0e7490&text=TRINH%20NGUYEN%20BAO%20DUY&fontColor=f8fafc&fontSize=32&fontAlignY=40&desc=%3E_%20FULL%20STACK%20DEVELOPER&descAlignY=62&descSize=16&animation=fadeIn&stroke=22d3ee&strokeWidth=1"
     alt="Trịnh Nguyễn Bảo Duy — Full Stack Developer"
   />
 </div>
 
 <div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1000&color=56B4D3&center=true&vCenter=true&width=650&lines=Always+learning+new+things;Building+useful+products+with+code;Exploring+AI%2C+Cloud+and+DevOps"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&pause=1000&color=0891B2&center=true&vCenter=true&width=700&lines=Crafting+modern+full-stack+experiences;Turning+ideas+into+useful+products;Learning%2C+building%2C+improving+every+day"
     alt="Typing introduction"
   />
 </div>
 
 <div align="center">
+  <img src="https://img.shields.io/badge/Full%20Stack-Developer-0891b2?style=for-the-badge&logo=code" alt="Full Stack Developer" />
+  <img src="https://img.shields.io/badge/FPT-University-f97316?style=for-the-badge&logo=google-scholar&logoColor=white" alt="FPT University" />
+  <img src="https://img.shields.io/badge/Ho%20Chi%20Minh-Vietnam-164e63?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ho Chi Minh City, Vietnam" />
+  <br><br>
   <a href="https://github.com/dbao3175">
     <img src="https://img.shields.io/badge/GitHub-dbao3175-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
   <!-- Thêm Facebook, LinkedIn và email của bạn tại đây khi sẵn sàng. -->
 </div>
 
-## 🙋‍♂️ Giới thiệu về tôi
+## 👨‍💻 About Me
 
-Xin chào! Mình là **Trịnh Nguyễn Bảo Duy** 👋, một lập trình viên đầy đam mê với công nghệ mới.
-
-- 🎓 **Học vấn:** FPT University
-- 💼 **Vai trò:** Full Stack Developer
-- 🌱 **Đang học:** Advanced AI, Cloud Computing, DevOps, BA
-- 💡 **Sở thích:** Coding, Basketball, Gaming
-- 📍 **Địa điểm:** Thành phố Hồ Chí Minh, Việt Nam
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>Xin chào, mình là Bảo Duy 👋</h3>
+      Mình là một <strong>Full Stack Developer</strong> yêu thích việc biến ý tưởng
+      thành sản phẩm thực tế. Mình quan tâm đến code dễ bảo trì, trải nghiệm người
+      dùng chỉn chu và cách một sản phẩm giải quyết đúng nhu cầu.
+      <br><br>
+      <em>“Learn deeply. Build thoughtfully. Improve continuously.”</em>
+    </td>
+    <td width="42%" valign="top">
+      <h3>⚡ Quick Snapshot</h3>
+      🎓 FPT University<br>
+      💼 Full Stack Developer<br>
+      🌱 Cloud · DevOps · BA<br>
+      📍 Thành phố Hồ Chí Minh<br>
+      🏀 Basketball · Gaming
+    </td>
+  </tr>
+</table>
 
 ## 🧩 Developer Toolkit
 
@@ -72,14 +89,14 @@ Xin chào! Mình là **Trịnh Nguyễn Bảo Duy** 👋, một lập trình vi�
 <table>
   <tr>
     <td width="50%">
-      <h3>🌐 Product Engineering</h3>
-      Building maintainable full-stack applications with modern web technologies,
-      clean APIs and thoughtful user experiences.
+      <h3>🎨 Frontend Craft</h3>
+      Creating responsive interfaces, smooth user experiences and maintainable
+      component systems for modern web products.
     </td>
     <td width="50%">
-      <h3>🤖 Applied AI</h3>
-      Exploring practical AI features, intelligent workflows and ways to bring
-      machine learning into real products.
+      <h3>⚙️ Backend Systems</h3>
+      Designing clean APIs, reliable business logic and data flows that help
+      applications scale with confidence.
     </td>
   </tr>
   <tr>
@@ -98,12 +115,15 @@ Xin chào! Mình là **Trịnh Nguyễn Bảo Duy** 👋, một lập trình vi�
 
 <div align="center">
   <img src="https://img.shields.io/badge/Status-Building%20in%20public-0891b2?style=for-the-badge" alt="Building in public" />
-  <img src="https://img.shields.io/badge/Focus-Full--stack%20%2B%20AI-164e63?style=for-the-badge" alt="Full-stack and AI" />
+  <img src="https://img.shields.io/badge/Focus-Full--stack%20Development-164e63?style=for-the-badge" alt="Full-stack Development" />
   <img src="https://img.shields.io/badge/Open%20to-Collaboration-0f172a?style=for-the-badge" alt="Open to collaboration" />
 </div>
 
 <p align="center">
   <code>CODE</code> · <code>LEARN</code> · <code>BUILD</code> · <code>REPEAT</code>
 </p>
+
+
+
 
 
