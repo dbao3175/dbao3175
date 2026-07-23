@@ -1,7 +1,7 @@
 ﻿<div align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:020617,45:0e7490,100:22d3ee&text=TRINH%20NGUYEN%20BAO%20DUY&fontColor=e0f2fe&fontSize=32&fontAlignY=43&desc=%3E_%20Full%20Stack%20Developer%20%2F%2F%20AI%20Explorer&descAlignY=61&descSize=16&animation=twinkling"
+    src="https://capsule-render.vercel.app/api?type=rect&height=210&color=0:0f172a,55:164e63,100:0891b2&text=TRINH%20NGUYEN%20BAO%20DUY&fontColor=f8fafc&fontSize=32&fontAlignY=40&desc=%3E_%20FULL%20STACK%20DEVELOPER%20%C2%B7%20AI%20EXPLORER&descAlignY=62&descSize=15&animation=fadeIn"
     alt="Trịnh Nguyễn Bảo Duy — Full Stack Developer"
   />
 </div>
@@ -67,46 +67,43 @@ Xin chào! Mình là **Trịnh Nguyễn Bảo Duy** 👋, một lập trình vi�
   </tr>
 </table>
 
-## 📊 GitHub Statistics
+## 🚀 What I'm Building Toward
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🌐 Product Engineering</h3>
+      Building maintainable full-stack applications with modern web technologies,
+      clean APIs and thoughtful user experiences.
+    </td>
+    <td width="50%">
+      <h3>🤖 Applied AI</h3>
+      Exploring practical AI features, intelligent workflows and ways to bring
+      machine learning into real products.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>☁️ Cloud & Delivery</h3>
+      Learning cloud architecture, DevOps practices and reliable deployment
+      pipelines for production systems.
+    </td>
+    <td width="50%">
+      <h3>📐 Product Thinking</h3>
+      Improving business analysis skills to connect technical decisions with
+      real user and business needs.
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=dbao3175&show_icons=true&theme=tokyonight&hide_border=true&locale=vi"
-    alt="GitHub statistics"
-  />
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=dbao3175&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    alt="Most used languages"
-  />
-</div>
-
-<div align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=dbao3175&theme=tokyonight&hide_border=true&locale=vi"
-    alt="GitHub contribution streak"
-  />
-</div>
-
-## 📈 Contribution Graph
-
-<div align="center">
-  <img
-    width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=dbao3175&bg_color=0d1117&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true"
-    alt="GitHub contribution graph"
-  />
-</div>
-
-<div align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=dbao3175&label=Profile%20views&color=56b4d3&style=flat-square"
-    alt="Profile views"
-  />
+  <img src="https://img.shields.io/badge/Status-Building%20in%20public-0891b2?style=for-the-badge" alt="Building in public" />
+  <img src="https://img.shields.io/badge/Focus-Full--stack%20%2B%20AI-164e63?style=for-the-badge" alt="Full-stack and AI" />
+  <img src="https://img.shields.io/badge/Open%20to-Collaboration-0f172a?style=for-the-badge" alt="Open to collaboration" />
 </div>
 
 <p align="center">
   <code>CODE</code> · <code>LEARN</code> · <code>BUILD</code> · <code>REPEAT</code>
 </p>
+
 
