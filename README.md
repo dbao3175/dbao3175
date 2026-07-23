@@ -1,7 +1,7 @@
-<div align="center">
+﻿<div align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:74c0fc,50:63e6be,100:f783ac&text=Tr%E1%BB%8Bnh%20Nguy%E1%BB%85n%20B%E1%BA%A3o%20Duy&fontColor=ffffff&fontSize=34&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=58&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:020617,45:0e7490,100:22d3ee&text=TRINH%20NGUYEN%20BAO%20DUY&fontColor=e0f2fe&fontSize=32&fontAlignY=43&desc=%3E_%20Full%20Stack%20Developer%20%2F%2F%20AI%20Explorer&descAlignY=61&descSize=16&animation=twinkling"
     alt="Trịnh Nguyễn Bảo Duy — Full Stack Developer"
   />
 </div>
@@ -30,27 +30,42 @@ Xin chào! Mình là **Trịnh Nguyễn Bảo Duy** 👋, một lập trình vi�
 - 💡 **Sở thích:** Coding, Basketball, Gaming
 - 📍 **Địa điểm:** Thành phố Hồ Chí Minh, Việt Nam
 
-## 🛠️ Tech Stack & Tools
+## 🧩 Developer Toolkit
 
-<div align="center">
-
-### 💻 Ngôn ngữ lập trình
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,html,css&theme=dark" alt="Python, JavaScript, TypeScript, Java, C++, HTML and CSS" />
-
-### 🚀 Frameworks & Libraries
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,vue&theme=dark" alt="React, Next.js, Node.js, Express and Vue" />
-
-### 🗄️ Databases & Cloud
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,gcp&theme=dark" alt="MongoDB, MySQL, PostgreSQL, AWS and Google Cloud" />
-
-### 🔧 Tools & Others
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux&theme=dark" alt="Git, GitHub, VS Code, Figma and Linux" />
-
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <strong>⚡ Languages I build with</strong>
+      <br><br>
+      <img src="https://skillicons.dev/icons?i=ts,js,python,java&theme=dark" alt="TypeScript, JavaScript, Python and Java" />
+      <br>
+      <img src="https://skillicons.dev/icons?i=cpp,html,css&theme=dark" alt="C++, HTML and CSS" />
+    </td>
+    <td align="center" width="50%">
+      <strong>🌐 Full-stack Web</strong>
+      <br><br>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,vue&theme=dark" alt="Next.js, React and Vue" />
+      <br>
+      <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>☁️ Data & Cloud</strong>
+      <br><br>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="PostgreSQL, MySQL and MongoDB" />
+      <br>
+      <img src="https://skillicons.dev/icons?i=aws,gcp&theme=dark" alt="AWS and Google Cloud" />
+    </td>
+    <td align="center" width="50%">
+      <strong>🛠️ Build, Ship & Design</strong>
+      <br><br>
+      <img src="https://skillicons.dev/icons?i=git,github,linux&theme=dark" alt="Git, GitHub and Linux" />
+      <br>
+      <img src="https://skillicons.dev/icons?i=vscode,figma&theme=dark" alt="VS Code and Figma" />
+    </td>
+  </tr>
+</table>
 
 ## 📊 GitHub Statistics
 
@@ -91,10 +106,7 @@ Xin chào! Mình là **Trịnh Nguyễn Bảo Duy** 👋, một lập trình vi�
   />
 </div>
 
-<div align="center">
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:f6d365,50:d4a5ff,100:a8edea"
-    alt=""
-  />
-</div>
+<p align="center">
+  <code>CODE</code> · <code>LEARN</code> · <code>BUILD</code> · <code>REPEAT</code>
+</p>
+
