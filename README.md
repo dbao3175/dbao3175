@@ -24,28 +24,15 @@
   <!-- Thêm Facebook, LinkedIn và email của bạn tại đây khi sẵn sàng. -->
 </div>
 
-## 👨‍💻 About Me
+## 🙋‍♂️ Giới thiệu về tôi
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <h3>Xin chào, mình là Bảo Duy 👋</h3>
-      Mình là một <strong>Full Stack Developer</strong> yêu thích việc biến ý tưởng
-      thành sản phẩm thực tế. Mình quan tâm đến code dễ bảo trì, trải nghiệm người
-      dùng chỉn chu và cách một sản phẩm giải quyết đúng nhu cầu.
-      <br><br>
-      <em>“Learn deeply. Build thoughtfully. Improve continuously.”</em>
-    </td>
-    <td width="42%" valign="top">
-      <h3>⚡ Quick Snapshot</h3>
-      🎓 FPT University<br>
-      💼 Full Stack Developer<br>
-      🌱 Cloud · DevOps · BA<br>
-      📍 Thành phố Hồ Chí Minh<br>
-      🏀 Basketball · Gaming
-    </td>
-  </tr>
-</table>
+Xin chào! Mình là **Trịnh Nguyễn Bảo Duy** 👋, một lập trình viên đầy đam mê với công nghệ mới.
+
+- 🎓 **Học vấn:** FPT University
+- 💼 **Vai trò:** Full Stack Developer
+- 🌱 **Đang học:** Advanced AI, Cloud Computing, DevOps, BA
+- 💡 **Sở thích:** Coding, Basketball, Gaming
+- 📍 **Địa điểm:** Thành phố Hồ Chí Minh, Việt Nam
 
 ## 🧩 Developer Toolkit
 
@@ -122,6 +109,7 @@
 <p align="center">
   <code>CODE</code> · <code>LEARN</code> · <code>BUILD</code> · <code>REPEAT</code>
 </p>
+
 
 
 
